@@ -87,5 +87,5 @@ Pilih kombinasi berikut di Sidebar untuk menguji seberapa cerdas model Backpropa
 - **Tidak Sehat (Junk Food Habit):** Pancake Syrup (Sarapan), Burger & Kentang Goreng (Siang), Bebek Goreng (Malam). Mesin akan mendeteksi defisit serat dan lonjakan lemak jenuh secara otomatis!
 
 ---
-*Dibuat untuk keperluan evaluasi Akademis dan Presentasi Pemrosesan Jaringan Syaraf Tiruan.*
+*Dibuat untuk keperluan UAS Jaringan Syaraf Tiruan.*
 *© 2026 | Moh Frendy Aprianto*
